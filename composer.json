@@ -1,0 +1,72 @@
+{
+    "name": "mizbanha/filament-media-library",
+    "description": "A complete media library for Filament with folders, tags, uploads, image editing, conversions and access control.",
+    "keywords": ["filament", "filament-plugin", "laravel", "media-library", "media-manager", "image-editor", "uploads"],
+    "homepage": "https://github.com/mizbanha/filament-media-library",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mizbanha"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/mizbanha/filament-media-library/issues",
+        "source": "https://github.com/mizbanha/filament-media-library",
+        "docs": "https://github.com/mizbanha/filament-media-library/blob/main/docs/index.md"
+    },
+    "require": {
+        "php": "^8.3",
+        "illuminate/support": "^12.0|^13.0",
+        "filament/filament": "^4.0|^5.0",
+        "livewire/livewire": "^3.5|^4.0",
+        "intervention/image": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mizbanha\\FilamentMediaLibrary\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Mizbanha\\FilamentMediaLibrary\\MediaLibraryServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require-dev": {
+        "larastan/larastan": "^3.0",
+        "laravel/pint": "^1.0",
+        "orchestra/testbench": "^10.0|^11.0",
+        "pestphp/pest": "^3.0|^4.0",
+        "pestphp/pest-plugin-livewire": "^3.0|^4.0",
+        "spatie/laravel-medialibrary": "^11.0",
+        "spatie/laravel-tags": "^4.10",
+        "spatie/laravel-translatable": "^6.0"
+    },
+    "suggest": {
+        "spatie/laravel-translatable": "Translatable title, alt text and caption",
+        "spatie/laravel-medialibrary": "Store library files through Spatie Media Library (storage.driver = spatie)",
+        "spatie/laravel-tags": "Keep media tags in spatie/laravel-tags (tags.driver = spatie)",
+        "league/flysystem-aws-s3-v3": "Direct-to-S3 multipart uploads",
+        "ext-imagick": "PDF thumbnails and the Imagick image driver"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Mizbanha\\FilamentMediaLibrary\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "analyse": "phpstan analyse",
+        "format": "pint"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        },
+        "sort-packages": true
+    }
+}

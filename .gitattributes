@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+
+# Keep development files out of the Composer dist archive
+/.github            export-ignore
+/.gitattributes     export-ignore
+/.gitignore         export-ignore
+/tests              export-ignore
+/phpunit.xml        export-ignore
+/phpstan.neon.dist  export-ignore
+/build-css.mjs      export-ignore
+/CHANGELOG.md       export-ignore
+/docs               export-ignore
+/SECURITY.md        export-ignore

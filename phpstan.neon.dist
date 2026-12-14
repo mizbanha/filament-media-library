@@ -1,0 +1,27 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 5
+    paths:
+        - src
+    # Optional integrations: only loaded when the host has them.
+    excludePaths:
+        analyse:
+            - src/Models/SpatieMedia.php
+            - src/Support/SpatieStorer.php
+    ignoreErrors:
+        # Optional columns and host models are read through getAttribute(); the
+        # model is configurable, so its methods (getTranslation, trashed…) are
+        # checked with method_exists() at run time.
+        - identifier: method.notFound
+        - identifier: property.notFound
+        # Views live under the package's "media-library::" namespace, unknown to the analyser.
+        - message: '#expects view-string\|null, string given#'
+        # Only called when the model uses SoftDeletes (MediaLibrary::trashEnabled()).
+        - message: '#undefined static method .*::onlyTrashed\(\)#'
+        # Used by host models, not by the package itself.
+        - identifier: trait.unused
+        - identifier: nullsafe.neverNull
+        # The trait also serves models without a $translatable property.
+        - identifier: function.alreadyNarrowedType
