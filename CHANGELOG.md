@@ -4,6 +4,20 @@ All notable changes to `mizbanha/filament-media-library` are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- TinyMCE support through amidesfahani/filament-tinyeditor: `MediaLibraryPicker` makes the library the editor's
+  media picker (a toolbar button and the browse button of the image, media and link dialogs), and
+  `MediaLibraryAttachmentProvider` stores images pasted, dropped or uploaded in the editor as library items. See
+  the rich editor docs.
+
+### Fixed
+
+- The library opened from a TinyMCE dialog or a fullscreen editor now opens above it (it opened underneath and
+  could not be clicked).
+
 ## [2.0.0] - 2026-12-14
 
 First public release, under the MIT license.
