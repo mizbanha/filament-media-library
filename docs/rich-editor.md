@@ -15,8 +15,8 @@ Images are inserted with their alt text in the current language; other files as 
 
 ## TinyMCE (amidesfahani/filament-tinyeditor)
 
-With [filament-tinyeditor](https://github.com/amidesfahani/filament-tinyeditor) installed (a version with
-`mediaPicker()`), the library is its media picker, and the store for images pasted or dropped into the editor:
+With [filament-tinyeditor](https://github.com/amidesfahani/filament-tinyeditor) installed (v5.0.10 / v4.0.16 or
+later), the library is its media picker, and the store for images pasted or dropped into the editor:
 
 ```php
 use AmidEsfahani\FilamentTinyEditor\TinyEditor;

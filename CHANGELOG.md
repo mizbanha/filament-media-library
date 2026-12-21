@@ -6,9 +6,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-12-21
+
 ### Added
 
-- TinyMCE support through amidesfahani/filament-tinyeditor: `MediaLibraryPicker` makes the library the editor's
+- TinyMCE support through amidesfahani/filament-tinyeditor (v5.0.10 / v4.0.16 or later): `MediaLibraryPicker` makes the library the editor's
   media picker (a toolbar button and the browse button of the image, media and link dialogs), and
   `MediaLibraryAttachmentProvider` stores images pasted, dropped or uploaded in the editor as library items. See
   the rich editor docs.
