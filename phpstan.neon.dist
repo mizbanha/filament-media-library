@@ -10,6 +10,7 @@ parameters:
         analyse:
             - src/Models/SpatieMedia.php
             - src/Support/SpatieStorer.php
+            - src/TinyEditor
     ignoreErrors:
         # Optional columns and host models are read through getAttribute(); the
         # model is configurable, so its methods (getTranslation, trashed…) are
