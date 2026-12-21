@@ -43,6 +43,8 @@
     x-on:keydown.window="onKeydown($event)"
     x-on:paste.window="onPaste($event)"
     @class(['cf-media-manager', 'h-full' => $inline])
+    {{-- One layer for the modal and its dialogs, above editors that open it from their own overlays (TinyMCE dialogs and fullscreen: z-index 1300). --}}
+    @unless ($inline) style="position: relative; z-index: 1400" @endunless
 >
     {{-- Another source has other upload settings and limits: this element is replaced on a switch, and hands them over. --}}
     <span hidden wire:key="cfg-{{ $currentSource }}" x-init="applyConfig(@js($cfg))"></span>

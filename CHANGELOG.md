@@ -13,6 +13,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
   `MediaLibraryAttachmentProvider` stores images pasted, dropped or uploaded in the editor as library items. See
   the rich editor docs.
 
+### Fixed
+
+- The library opened from a TinyMCE dialog or a fullscreen editor now opens above it (it opened underneath and
+  could not be clicked).
+
 ## [2.0.0] - 2026-12-14
 
 First public release, under the MIT license.
